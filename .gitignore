@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+venv/
+.env
+wandb/
+out/
+*.safetensors
+*.bin
+*.pt
+checkpoint-*/
+.DS_Store
